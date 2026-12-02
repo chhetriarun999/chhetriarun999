@@ -1,6 +1,6 @@
 (function(){
   "use strict";
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduceMotion = false; // Portfolio animations start automatically.
 
   /* ============ MATRIX RAIN (canvas, no video) ============ */
   var canvas = document.getElementById("rain");
