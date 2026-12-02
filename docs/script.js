@@ -11,7 +11,7 @@
     mixed: "アィウェオカキクケコ{}<>;=+-01#$アカサタナハマヤラワ0123456789"
   };
   var mode = "code";
-  var speedMul = 1, densityMul = 1, running = true;
+  var speedMul = 0.4, densityMul = 1.6, running = true;
   var FONT = 16;
   var cols = [];
   var W = 0, H = 0;
@@ -91,28 +91,6 @@
   } else {
     requestAnimationFrame(frame);
   }
-
-  /* controls */
-  var toggle = document.getElementById("rainToggle");
-  function syncToggle(){
-    toggle.textContent = running ? "⏸ pause rain" : "▶ resume rain";
-    toggle.setAttribute("aria-pressed", running ? "true" : "false");
-  }
-  toggle.addEventListener("click", function(){
-    running = !running;
-    if (running) requestAnimationFrame(frame);
-    syncToggle();
-  });
-  syncToggle();
-  var modeBtns = document.querySelectorAll("[data-mode]");
-  modeBtns.forEach(function(b){
-    b.addEventListener("click", function(){
-      mode = b.getAttribute("data-mode");
-      modeBtns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-    });
-  });
-  document.getElementById("speed").addEventListener("input", function(e){ speedMul = parseFloat(e.target.value); });
-  document.getElementById("density").addEventListener("input", function(e){ densityMul = parseFloat(e.target.value); buildColumns(); });
 
   /* ============ BOOT SEQUENCE ============ */
   var bootEl = document.getElementById("boot");
