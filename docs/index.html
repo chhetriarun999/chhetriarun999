@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Arun Chhetri — Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<div class="wrap">
+  <div class="topbar">
+    <div class="prompt" aria-hidden="true">arun@tru:<b>~/portfolio</b>$<span class="cursor"></span></div>
+    <nav aria-label="Sections">
+      <a href="#about">./about</a>
+      <a href="#projects">./projects</a>
+      <a href="#skills">./skills</a>
+      <a href="#experience">./experience</a>
+      <a href="#contact">./contact</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <div class="terminal">
+    <div class="term-head" aria-hidden="true">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="file">arun_chhetri — zsh — whoami</span>
+    </div>
+    <div class="term-body">
+      <p class="boot" id="boot" aria-hidden="true"></p>
+      <h1>Arun <span class="grn">Chhetri</span></h1>
+      <div class="typed-line" aria-label="Roles"><span id="typed"></span></div>
+      <p class="lede">Third-year <strong>Bachelor of Computing Science</strong> co-op student at <strong>Thompson Rivers University</strong> in Kamloops, BC — building software, robots, and a five-month run at a <strong>January 2027 co-op</strong>. Research assistant by day, radio host by night.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#projects">▸ view_projects()</a>
+        <a class="btn ghost" href="https://github.com/chhetriarun999" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://linkedin.com/in/arunchhetri" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">120+</div><div class="lbl">weekly radio shows hosted</div></div>
+      <div class="stat"><div class="num">1587</div><div class="lbl">FIDE chess rating</div></div>
+      <div class="stat"><div class="num">2×</div><div class="lbl">Dean's List — Winter 2023, Fall 2024</div></div>
+      <div class="stat"><div class="num">2027</div><div class="lbl">expected graduation · BCS, TRU</div></div>
+    </div>
+  </div>
+
+  <!-- RAIN CONTROLS -->
+  <div class="controls" role="group" aria-label="Matrix rain controls">
+    <span class="tag">// rain.config</span>
+    <button type="button" id="rainToggle" aria-pressed="true">⏸ pause rain</button>
+    <button type="button" data-mode="code" aria-pressed="true">code glyphs</button>
+    <button type="button" data-mode="katakana" aria-pressed="false">katakana</button>
+    <button type="button" data-mode="mixed" aria-pressed="false">mixed</button>
+    <label for="speed">speed <input type="range" id="speed" min="0.4" max="2.4" step="0.2" value="1" /></label>
+    <label for="density">density <input type="range" id="density" min="0.4" max="1.6" step="0.2" value="1" /></label>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="sec-head"><span class="cmd">$ cat</span><h2>about.txt</h2><span class="rule"></span></div>
+    <div class="panel">
+      <p>I'm a computing science student at <strong>Thompson Rivers University</strong> who likes systems that move — differential-drive robots, pathfinding simulations, and full-stack apps people actually use. Right now I'm a <span class="hl">Research Assistant on TRU's Mobile Augmented Reality project</span> (Unity / C#), and I'm available for a <strong>January 2027 co-op</strong>.</p>
+      <p>Off the keyboard, I've hosted <strong>“Journey with Arun”</strong> on CFBX 92.5 FM every week since February 2023 — 120+ shows and counting — and I play competitive chess (FIDE 1587, 2nd place at the 2021 Mayor Cup). I came to Canada from Nepal in December 2022 and I've been building ever since.</p>
+      <p>Currently shipping: <span class="hl">ChessLive</span>, a MERN-stack chess platform — React, Node.js, Express, MongoDB — while grinding Python &amp; DSA daily.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="sec-head"><span class="cmd">$ ls</span><h2>~/projects</h2><span class="rule"></span></div>
+    <div class="grid">
+      <article class="proj">
+        <span class="flag">NOW BUILDING</span>
+        <div class="path">~/projects/chesslive</div>
+        <h3>ChessLive</h3>
+        <p>A full-stack chess platform built on the MERN stack — live games, a real project built feature by feature, deploying in April 2027.</p>
+        <div class="tags"><span class="tagchip">React</span><span class="tagchip">Node.js</span><span class="tagchip">Express</span><span class="tagchip">MongoDB</span></div>
+      </article>
+      <article class="proj">
+        <div class="path">~/projects/humanoid-robot</div>
+        <h3>Humanoid Robot — Team Lead</h3>
+        <p>Led the build of a humanoid robot with differential DC wheel drive and a mechanical arm: 12V DC motors, polarity switching, and a stepper-motor torso.</p>
+        <div class="tags"><span class="tagchip">Robotics</span><span class="tagchip">DC Motors</span><span class="tagchip">Stepper Control</span><span class="tagchip">Hardware</span></div>
+      </article>
+      <article class="proj">
+        <div class="path">~/projects/integrity-case-system</div>
+        <h3>Academic Integrity Case Management</h3>
+        <p>A case-management system for academic integrity files, pairing a C# .NET WinForms front end with Python-driven statistics.</p>
+        <div class="tags"><span class="tagchip">C#</span><span class="tagchip">.NET WinForms</span><span class="tagchip">Python</span></div>
+      </article>
+      <article class="proj">
+        <div class="path">~/projects/police-thief-chase</div>
+        <h3>AI Police &amp; Thief Chase Simulation</h3>
+        <p>An AI chase simulation comparing classic pathfinding — BFS, Dijkstra, and A* — as pursuer and runner fight over the grid.</p>
+        <div class="tags"><span class="tagchip">BFS</span><span class="tagchip">Dijkstra</span><span class="tagchip">A*</span><span class="tagchip">AI</span></div>
+      </article>
+      <article class="proj">
+        <div class="path">~/projects/movee</div>
+        <h3>MOVEE — Habit Tracking App</h3>
+        <p>A habit-tracking web app built with HTML, CSS, and JavaScript and shipped on GitHub Pages (Sep–Dec 2024).</p>
+        <div class="tags"><span class="tagchip">HTML</span><span class="tagchip">CSS</span><span class="tagchip">JavaScript</span></div>
+      </article>
+      <article class="proj">
+        <div class="path">~/projects/hotel-website</div>
+        <h3>Hotel Website</h3>
+        <p>A complete hotel website — rooms, presentation, and booking flow — built with HTML, CSS, and JavaScript (Sep–Dec 2024).</p>
+        <div class="tags"><span class="tagchip">HTML</span><span class="tagchip">CSS</span><span class="tagchip">JavaScript</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head"><span class="cmd">$ cat</span><h2>stack.json</h2><span class="rule"></span></div>
+    <div class="skills">
+      <div class="skillbox">
+        <h3>"languages"</h3>
+        <ul><li>Python</li><li>C / C++</li><li>C#</li><li>Java</li><li>JavaScript</li></ul>
+      </div>
+      <div class="skillbox">
+        <h3>"tools_&amp;_platforms"</h3>
+        <ul><li>Git &amp; GitHub</li><li>Visual Studio / VS Code</li><li>Linux &amp; Windows</li><li>Unity</li><li>.NET WinForms</li></ul>
+      </div>
+      <div class="skillbox">
+        <h3>"interests"</h3>
+        <ul><li>Robotics &amp; hardware</li><li>PLC / HMI</li><li>Industrial sensors</li><li>Algorithms &amp; DSA</li><li>Augmented reality</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-head"><span class="cmd">$ git log</span><h2>--experience</h2><span class="rule"></span></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="when">Jun 2026 — present</div>
+        <h3>Research Assistant — Mobile Augmented Reality Project, TRU</h3>
+        <p>Building AR experiences in Unity and C# as part of a TRU research project.</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">Feb 2023 — present</div>
+        <h3>Radio Show Host — “Journey with Arun”, CFBX 92.5 FM</h3>
+        <p>120+ weekly shows hosted live on Kamloops campus-community radio. Invited presenter, Kamloops Adult Learners Society (Jan 2025).</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">Mar 2023 — present</div>
+        <h3>Auxiliary Front Reception / Food Services, TRU</h3>
+        <p>Front reception and kitchen support at Thompson Rivers University.</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">2023 — 2025</div>
+        <h3>Honours</h3>
+        <p>Dean's List (Winter 2023, Fall 2024) · Exceptional Student Award (Winter 2024, Fall 2025) · WHMIS 2015 certified.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEYOND CODE -->
+  <section>
+    <div class="sec-head"><span class="cmd">$ ./run</span><h2>beyond_the_terminal.sh</h2><span class="rule"></span></div>
+    <div class="duo">
+      <div class="badge-card">
+        <div class="big">1587</div>
+        <h3>FIDE-rated chess player</h3>
+        <p>2nd place, Mayor Cup 2021. Chess isn't a hobby on the side — it's the design soul of ChessLive, the app I'm building now.</p>
+      </div>
+      <div class="badge-card">
+        <div class="big">ON AIR</div>
+        <h3>Journey with Arun — CFBX 92.5 FM</h3>
+        <p>A weekly show since February 2023. 120+ broadcasts of stories, music, and Kamloops voices.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact">
+      <h2>$ ./say_hello <span class="grn">--coop-jan-2027</span></h2>
+      <p>I'm looking for a software / tech co-op starting January 2027 — web development first, then software engineering, IT, or business analyst roles. The fastest way to reach me is email or LinkedIn.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:chhetria22@mytru.ca">✉ chhetria22@mytru.ca</a>
+        <a class="btn ghost" href="https://linkedin.com/in/arunchhetri" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" href="https://github.com/chhetriarun999" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Arun Chhetri · Kamloops, BC</span>
+    <span>background: canvas rain — 0 video files were harmed</span>
+  </footer>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
